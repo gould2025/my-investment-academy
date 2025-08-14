@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brand Guide - Investment Academy</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body { background:#FFFFFF; }
+    .brand-wrap { max-width:960px; margin:40px auto; background:#fff; padding:40px; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,.06); }
+    .swatch { display:flex; gap:16px; flex-wrap:wrap; }
+    .swatch .box { width:160px; height:100px; border-radius:8px; display:flex; align-items:center; justify-content:center; color:#fff; font-weight:700; }
+    h1,h2 { color:#0B1F3A; }
+    .logo-row { display:flex; gap:20px; align-items:center; }
+    .tone ul { margin-left: 1.2rem; }
+    @media print { .no-print { display:none; } .brand-wrap { box-shadow:none; } }
+  </style>
+    <link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+  <div class="brand-wrap">
+    <h1>Investment Academy — Brand Guide</h1>
+    <p class="no-print"><a class="btn btn-primary" href="#" onclick="window.print();return false;">Print / Save as PDF</a></p>
+
+    <h2>Logo</h2>
+    <div class="logo-row">
+      <img src="assets/logo.svg" alt="Logo" style="height:64px;">
+      <div>
+        <p>Primary logo (horizontal). Use on dark or light backgrounds.</p>
+        <p>Clear space: Height of the shield around all sides.</p>
+      </div>
+    </div>
+
+    <h2>Colors</h2>
+    <div class="swatch">
+      <div class="box" style="background:#0B1F3A;">Navy #0B1F3A</div>
+      <div class="box" style="background:#D4AF37; color:#0B1F3A;">Gold #D4AF37</div>
+      <div class="box" style="background:#B38E2E; color:#fff;">Dark Gold #B38E2E</div>
+      <div class="box" style="background:#F4F4F4; color:#111;">Gray #F4F4F4</div>
+      <div class="box" style="background:#1C1C1C;">Charcoal #1C1C1C</div>
+    </div>
+
+    <h2>Typography</h2>
+    <p><strong>Headings:</strong> Merriweather Bold</p>
+    <p><strong>Body:</strong> Open Sans Regular</p>
+
+    <h2>Tone of Voice</h2>
+    <div class="tone">
+      <ul>
+        <li>Confident, never arrogant.</li>
+        <li>Educational and practical — always tie concepts to actions.</li>
+        <li>Concise, structured, adult audience (18+).</li>
+      </ul>
+    </div>
+
+    <h2>Buttons & UI</h2>
+    <p>Primary actions use <strong>Gold</strong>. Secondary actions use <strong>outline Gold</strong>. Emphasize clarity and accessibility.</p>
+  </div>
+    <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("service-worker.js");}</script>
+</body>
+</html>

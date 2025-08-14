@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson - Investment Academy</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <a class="logo" href="index.html">Investment Academy</a>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="starter-course.html">Starter Course</a></li>
+                    <li><a href="advanced-course.html">Advanced Course</a></li>
+                                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="lesson-container">
+            <div class="lesson-sidebar">
+                <h3>Course Navigation</h3>
+                <div class="sidebar-progress">
+                    <div id="sidebarProgressText" class="sidebar-progress-text">Lesson 1 of 12</div>
+                    <div class="sidebar-progress-bar"><div id="sidebarProgressFill" class="sidebar-progress-fill" style="width:0%"></div></div>
+                </div>
+                <div id="lessonNav">
+                    <!-- Navigation will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <div class="lesson-content">
+                <div class="lesson-header">
+                    <span class="lesson-number" id="lessonNumber">Lesson</span>
+                    <h1 id="lessonTitle">Loading...</h1>
+                </div>
+
+                <div class="lesson-body">
+                    <div class="lesson-summary" id="lessonSummary"></div>
+
+                    <div class="dialogue-section" id="dialogueSection">
+                        <h3>💬 Benny & Barry's Take</h3>
+                        <div id="dialogueContent"></div>
+                    </div>
+
+                    <div class="goals-section">
+                        <h3>🎯 Learning Goals</h3>
+                        <ul id="lessonGoals">
+                </ul>
+                    </div>
+
+                    <div class="readings-section">
+                        <h3>📚 Recommended Readings</h3>
+                        <div id="lessonReadings"></div>
+                    </div>
+
+                    <div class="actions-section" id="actionsSection">
+  <h3>✅ Actions for this Lesson</h3>
+  <ul id="actionsList" class="actions-list">
+                </ul>
+</div>
+
+<div class="workbook-section">
+                        <h3>📝 Workbook Exercises</h3>
+                        <div id="workbookExercises"></div>
+                        <div class="lesson-navigation">
+    <label class="complete-toggle"><input type="checkbox" id="lessonCompleteChk"> Mark lesson complete</label>
+
+                            <button id="prevLesson" class="btn btn-secondary">← Previous</button>
+                            <button id="printLesson" class="btn btn-secondary">🖨️ Print</button>
+                            <button id="nextLesson" class="btn btn-primary">Next →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Investment Academy.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("service-worker.js");}</script>
+</body>
+</html>
